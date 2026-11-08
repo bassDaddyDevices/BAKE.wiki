@@ -37,7 +37,6 @@ flowchart LR
 **Modules**
 - [BakeGraph](BakeGraph), [BakeDSP](BakeDSP), [BakeGPU](BakeGPU), [BakeRender](BakeRender), [BakeCanvas](BakeCanvas), [BakeSession](BakeSession), [the BAKE app](BAKE-app)
 - [All nodes](All-nodes): one page per node, in plain words, with every control (generated from the code)
-- Node catalog: every node, its pins, controls and status
 
 **Flows**
 - [Bake](Bake-flow): the Bake button to files and card pictures
@@ -48,11 +47,7 @@ flowchart LR
 **Concepts**
 - [Resampling Audio Workstation](Resampling-Audio-Workstation-RAW), [Dual-surface node](Dual-surface-node), [Modulation signal](Modulation-signal), [Bang convention](Bang-trigger-convention)
 - [Length rules](Length-rules), [Chunk invariance](Chunk-invariance), [Saved sound never changes](Saved-sound-never-changes), [Zero-copy buffer](Zero-copy-buffer)
-- [Custom node](Custom-node), [Feedback loop](Feedback-loop), [Licensing policy](Licensing-policy)
+- [Custom node](Custom-node), [Feedback loop](Feedback-loop), [Licensing policy](Licensing-policy), [How batches work](How-batches-work)
 
 **Guides**
-- Node development spec: the contract for adding nodes and fixing bugs
-- Open node specs: agreed specs, including custom nodes (§12)
-- Requirements coverage: every PRD requirement against its tests (M6)
-
-**History**: wiki log. **Archive**: superseded originals, image-engine PRD, architecture blueprint, integration strategy.
+- [Pairwise convolution](Pairwise-convolution-one-carrier-against-a-folder): one carrier convolved with every file in a folder
